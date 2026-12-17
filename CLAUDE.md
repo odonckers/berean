@@ -1,5 +1,7 @@
 # Working on Berean
 
+Follow [odonckers/conventions](https://github.com/odonckers/conventions) for the rules every odonckers repository shares. This file adds only this project's own.
+
 ## UI changes need reviewed screenshots
 
 A pull request that changes what the mobile app shows must not be merged
